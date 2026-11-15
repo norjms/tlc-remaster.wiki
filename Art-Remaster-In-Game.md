@@ -1,6 +1,6 @@
 # Art remaster: in game
 
-Screenshots from the running game on Windows at 2x (2048x1536), with the remastered interface screens. Text, lists and buttons are drawn by the game itself. Not yet redrawn: buttons and a few game-drawn panels (profession cards, crew station rows), and the debug readout in the top left corner (DEBUG_MODE is on in globals.lua).
+Screenshots from the running game on Windows at 2x (2048x1536), with the remastered interface screens. Text and lists are drawn by the game itself; the buttons, prompts and profession cards are the remastered glass set. The debug readout is off for normal play.
 
 ### Title screen
 
