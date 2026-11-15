@@ -1,6 +1,10 @@
 # Art remaster: in game
 
-Screenshots from the running game on Windows at 2x (2048x1536), with the remastered interface screens. Text and lists are drawn by the game itself; the buttons, prompts and profession cards are the remastered glass set. The debug readout is off for normal play.
+Screenshots from the running game on Windows at 2x (2048x1536), with the remastered interface screens. Text and lists are drawn by the game itself; everything else is the remastered set: station screens, glass buttons and HUD, the starport promenade and the story background.
+
+### Story
+
+![Story in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_startup.jpg)
 
 ### Title screen
 
@@ -49,3 +53,23 @@ Screenshots from the running game on Windows at 2x (2048x1536), with the remaste
 ### Credits
 
 ![Credits in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_credits.jpg)
+
+### Starport
+
+![Starport in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_starport.jpg)
+
+### In a star system
+
+![In a star system in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_interplanetary.jpg)
+
+### Hyperspace
+
+![Hyperspace in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_hyperspace.jpg)
+
+### Planet orbit
+
+![Planet orbit in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_planetorbit.jpg)
+
+### Planet surface
+
+![Planet surface in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_planetsurface.jpg)
