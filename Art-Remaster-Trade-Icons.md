@@ -1,6 +1,6 @@
 # Art remaster: trade goods icons
 
-Real-ESRGAN 4x upscale, then a FLUX restyle at strength 0.55 (option C), with the original transparency kept.
+New modern renders, not tied to the original art: each commodity reimagined as a 3D product shot (FLUX schnell, one shared studio style: physically based materials, warm key light, cyan rim light, three-quarter view), background removed with rembg.
 
 ### Crystal Sphere
 
