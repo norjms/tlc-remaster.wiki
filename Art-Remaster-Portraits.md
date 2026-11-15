@@ -1,6 +1,6 @@
 # Art remaster: alien portraits
 
-Real-ESRGAN 4x upscale, then a FLUX restyle at strength 0.55 (option C). Not yet done: the Pirate portrait (the original is a text placeholder) and cleanup of small artifacts on Nyssian and Spemin. Tafel is a flat sketch in the original and needs new art.
+New modern AAA character portraits, not tied to the original art: each species redesigned from a description of its signature features (FLUX schnell, one shared style: head and upper body, dramatic key light with a cool rim light, dark atmospheric background hinting at the species home). The Pirate and Tafel originals were placeholders and got their first real portraits.
 
 ### Barzhon
 
@@ -31,6 +31,12 @@ Real-ESRGAN 4x upscale, then a FLUX restyle at strength 0.55 (option C). Not yet
 | Before | After |
 | --- | --- |
 | ![portrait_nyssian before](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/portrait_nyssian_before.jpg) | ![portrait_nyssian after](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/portrait_nyssian_after.jpg) |
+
+### Pirate
+
+| Before | After |
+| --- | --- |
+| ![portrait_pirate before](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/portrait_pirate_before.jpg) | ![portrait_pirate after](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/portrait_pirate_after.jpg) |
 
 ### Spemin
 
