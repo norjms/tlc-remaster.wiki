@@ -5,6 +5,7 @@ Side-by-side comparisons of the original art and the remastered versions, shown 
 - [[Ships|Art-Remaster-Ships]] (12)
 - [[Alien portraits|Art-Remaster-Portraits]] (9)
 - [[Trade goods icons|Art-Remaster-Trade-Icons]] (38)
+- [[In game, 2x|Art-Remaster-In-Game]]
 - [[Interface screens|Art-Remaster-Interface]] (12)
 
 ## How the game uses the new art
