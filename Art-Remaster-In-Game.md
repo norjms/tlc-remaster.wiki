@@ -82,7 +82,7 @@ New starfield and sun; planets are lit from the direction of the sun, with a dar
 
 ### Encounter
 
-Combat: hex shield bubble around the ship, a Blender-rendered asteroid, laser bolts. Explosions, missiles, power-ups and asteroid sheets are all new.
+Combat: a seamless nebula star field, a hex shield bubble around the ship, a Blender-rendered asteroid, laser bolts. Explosions, missiles, power-ups and asteroid sheets are all new.
 
 ![Encounter combat in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_encounter_combat.jpg)
 
