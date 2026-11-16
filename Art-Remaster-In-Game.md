@@ -66,6 +66,8 @@ The concourse is painted (riveted bulkheads, pipes, amber work lights) with a bl
 
 ![In a star system in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_interplanetary.jpg)
 
+New starfield and sun; planets are lit from the direction of the sun, with a dark night side.
+
 ### Hyperspace
 
 ![Hyperspace in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_hyperspace.jpg)
@@ -87,3 +89,9 @@ Combat: hex shield bubble around the ship, a Blender-rendered asteroid, laser bo
 Communication: the alien portrait and the new tactical schematic of their ship. The command buttons are the new line icons.
 
 ![Encounter communication in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_encounter_comms.jpg)
+
+### Starmap
+
+Glass panel with a nebula backdrop and coordinate grid; stars glow in their spectral colours.
+
+![Starmap in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_starmap.jpg)
