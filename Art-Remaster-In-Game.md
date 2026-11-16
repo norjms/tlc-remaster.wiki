@@ -77,3 +77,13 @@ The concourse is painted (riveted bulkheads, pipes, amber work lights) with a bl
 ### Planet surface
 
 ![Planet surface in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_planetsurface.jpg)
+
+### Encounter
+
+Combat: hex shield bubble around the ship, a Blender-rendered asteroid, laser bolts. Explosions, missiles, power-ups and asteroid sheets are all new.
+
+![Encounter combat in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_encounter_combat.jpg)
+
+Communication: the alien portrait and the new tactical schematic of their ship. The command buttons are the new line icons.
+
+![Encounter communication in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_encounter_comms.jpg)
