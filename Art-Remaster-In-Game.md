@@ -1,6 +1,6 @@
 # Art remaster: in game
 
-Screenshots from the running game on Windows at 2x (2048x1536), with the remastered interface screens. Text and lists are drawn by the game itself; everything else is the remastered set: station screens, glass buttons and HUD, the starport promenade and the story background.
+Screenshots from the running game on Windows at 2x (2048x1536), with the remastered interface screens. Text and lists are drawn by the game itself; everything else is the remastered set: station screens, glass buttons and HUD, the starport concourse and captain and the story background.
 
 ### Story
 
@@ -57,6 +57,10 @@ Screenshots from the running game on Windows at 2x (2048x1536), with the remaste
 ### Starport
 
 ![Starport in game](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/ingame_starport.jpg)
+
+The concourse is painted (riveted bulkheads, pipes, amber work lights) with a blast-door bay and backlit sign for each of the eight rooms. The captain is a 3D model in a white pressure suit with an EMU-style life support pack, rendered in Blender as a 16-frame walk:
+
+![Captain walking in the starport at 1x](https://raw.githubusercontent.com/wiki/norjms/tlc-remaster/images/starport_captain_walk.gif)
 
 ### In a star system
 
